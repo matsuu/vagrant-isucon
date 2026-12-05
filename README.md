@@ -6,6 +6,7 @@
 
 | 回 | 予選 | 本選 |
 | --- | --- | --- |
+| ISUCON2026 | [1台構成](https://github.com/matsuu/vagrant-isucon/tree/main/isucon2026-standalone) | |
 | ISUCON1 | x | TBD |
 | ISUCON2 | x | [1台構成](https://github.com/matsuu/vagrant-isucon/tree/master/isucon2) |
 | ISUCON3 | [1台構成](https://github.com/matsuu/vagrant-isucon/tree/master/isucon3-qualifier) | TBD |
